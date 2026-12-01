@@ -23,7 +23,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 
 ---
 
-## Alle 71 apps
+## Alle 72 apps
 
 ### 🤖 AI
 
@@ -62,6 +62,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 | [**DraveShot**](https://github.com/mbrv4ever/DraveShot) | Schermafbeeldingen en schermopnames met annotaties. | 0.1.10 |
 | [**DraveTag**](https://github.com/mbrv4ever/DraveTag) | Media-tags bewerken en bulk hernoemen. | 0.5.1 |
 | [**DraveTranslate**](https://github.com/mbrv4ever/DraveTranslate) | Offline vertaler. | 0.1.4 |
+| [**DraveVerkenner**](https://github.com/mbrv4ever/DraveVerkenner) | Snelle verkenner met grote knoppen en een voorbeeldscherm: snel naar je mappen en schijven, eigen vaste plekken, razendsnel zoeken. Verwijderen gaat altijd naar de Prullenbak. | 1.0 |
 | [**DraveWeer**](https://github.com/mbrv4ever/DraveWeer) | Het weerbericht en de verwachting voor jouw plaats, groot en duidelijk. | 1.1.1 |
 | [**DraveZoom**](https://github.com/mbrv4ever/DraveZoom) | Schermvergrootglas: vergroot het stuk scherm rond je muis, met filters (grijswaarden, kleuren omkeren, hoog contrast) voor wie slecht ziet. Lokaal, offline, gratis (met donatie). | 0.16.2 |
 
