@@ -23,7 +23,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 
 ---
 
-## Alle 72 apps
+## Alle 73 apps
 
 ### 🤖 AI
 
@@ -63,6 +63,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 | [**DraveTag**](https://github.com/mbrv4ever/DraveTag) | Media-tags bewerken en bulk hernoemen. | 0.5.1 |
 | [**DraveTranslate**](https://github.com/mbrv4ever/DraveTranslate) | Offline vertaler. | 0.1.4 |
 | [**DraveVerkenner**](https://github.com/mbrv4ever/DraveVerkenner) | Snelle verkenner met grote knoppen en een voorbeeldscherm: snel naar je mappen en schijven, eigen vaste plekken, razendsnel zoeken. Verwijderen gaat altijd naar de Prullenbak. | 1.0 |
+| [**DraveNotitie**](https://github.com/mbrv4ever/DraveNotitie) | Plakbriefje rechtsboven op je bureaublad met een lijstje om af te vinken; even uit beeld naar het systeemvak bij de klok. | 1.1 |
 | [**DraveWeer**](https://github.com/mbrv4ever/DraveWeer) | Het weerbericht en de verwachting voor jouw plaats, groot en duidelijk. Nu supersnel in Rust, met de temperatuur in het systeemvak. | 2.0 |
 | [**DraveZoom**](https://github.com/mbrv4ever/DraveZoom) | Schermvergrootglas: vergroot het stuk scherm rond je muis, met filters (grijswaarden, kleuren omkeren, hoog contrast) voor wie slecht ziet. Lokaal, offline, gratis (met donatie). | 0.16.2 |
 
