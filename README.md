@@ -23,7 +23,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 
 ---
 
-## Alle 73 apps
+## Alle 74 apps
 
 ### 🤖 AI
 
@@ -56,7 +56,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 | [**DraveOS**](https://github.com/mbrv4ever/DraveOS) | Een eigen bureaublad bovenop Windows: taakbalk, startmenu met al je Drave-apps en Windows-programma's (Kladblok, Paint, Verkenner), alles in vensters binnen DraveOS. | 0.3.0 |
 | [**DravePDF**](https://github.com/mbrv4ever/DravePDF) | PDF-gereedschap en ondertekenen. | 0.17.4 |
 | [**DravePoort**](https://github.com/mbrv4ever/DravePoort) | Startportaal voor je Dravenlock-apps. | 0.2.1 |
-| [**DraveSchrijf**](https://github.com/mbrv4ever/DraveSchrijf) | Rustig schrijven aan je boek, met inspreken en voorlezen. | 1.0.5 |
+| [**DraveSchrijf**](https://github.com/mbrv4ever/DraveSchrijf) | Rustig schrijven aan je boek, met inspreken en voorlezen. | 1.0.6 |
 | [**DraveSheet**](https://github.com/mbrv4ever/DraveSheet) | Invulbare D&D character sheets. | 0.4.4 |
 | [**DraveShopBuddy**](https://github.com/mbrv4ever/DraveShopBuddy) | Zoekmachine voor de laagste prijs: honderden webwinkels, heel internet en een prijswachter met prijsalarm. | 0.1.3 |
 | [**DraveShot**](https://github.com/mbrv4ever/DraveShot) | Schermafbeeldingen en schermopnames met annotaties. | 0.1.10 |
@@ -72,6 +72,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 | App | Wat doet het? | Versie |
 |---|---|---|
 | [**DraveKaraoke**](https://github.com/mbrv4ever/DraveKaraoke) | Samen zingen met je pc en je mobiel: kies een YouTube-liedje op je mobiel, de songtekst loopt mee (ook duet). Met muziek-modus en eigen Android-app. Alles blijft thuis op je wifi. | 0.2 |
+| [**DraveSplitser**](https://github.com/mbrv4ever/DraveSplitser) | Haal een liedje uit elkaar: zonder zang (je eigen karaoke), de instrumenten los, of alleen een schone stem. Helemaal offline. | 1.0.0 |
 | [**DraveComic**](https://github.com/mbrv4ever/DraveComic) | Maak je eigen stripboek: vakjes, plaatjes, zelf tekenen in lagen, ballonnen en geluidswoorden, achtergronden laag op laag, kaft en bladeren. Als PDF of plaatjes. | 0.6.0 |
 | [**DraveWriter**](https://github.com/mbrv4ever/DraveWriter) | Maak je eigen receptenboek of een gewoon boek: voedingswaarden vanzelf (NEVO, RIVM), personen rekenen mee, kaft en inhoud vanzelf. Als PDF of drukklaar. | 0.2.1 |
 | [**DraveEReader**](https://github.com/mbrv4ever/DraveEReader) | E-boeklezer en voorlezer. | 0.1.9 |
