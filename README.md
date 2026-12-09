@@ -23,7 +23,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 
 ---
 
-## Alle 74 apps
+## Alle 75 apps
 
 ### 🤖 AI
 
@@ -133,6 +133,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 | [**DraveAPK**](https://github.com/mbrv4ever/DraveAPK) | Bouw je Python/Kivy-app naar Android, met knoppen. | 0.1.2 |
 | [**DraveKITT Mobile**](https://github.com/mbrv4ever/DraveKITTMobile) | KITT op je telefoon (Android). Werkt samen met de KITT-Server op je pc: die doet het denkwerk, de telefoon praat en luistert. | 0.2.1 |
 | [**DraveNavi**](https://github.com/mbrv4ever/DraveNavi) | Navigatie voor Android: lopen, fietsen en auto, met grote pijlen, veel contrast, live verkeer (NDW) en een Nederlandse stem. | 1.0.4 |
+| [**DraveOpruimer**](https://github.com/mbrv4ever/DraveOpruimer) | Voor (oude) Android-telefoons: zie welke apps stiekem op de achtergrond draaien en ruim ze met één tik op. Groot en duidelijk, vanaf Android 5. | 0.1.0 |
 | [**DraveWeer voor Android**](https://github.com/mbrv4ever/DraveWeerAndroid) | Het weer op je Android-telefoon, groot en duidelijk: nu, per uur, per week, regen per kwartier, buienradar en een stem die het weer voorleest. | 0.3.1 |
 
 ---
