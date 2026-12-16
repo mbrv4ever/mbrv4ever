@@ -49,7 +49,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 | [**DraveKas**](https://github.com/mbrv4ever/DraveKas) | Je huishoudboekje, groot en duidelijk: zie meteen wat er deze maand nog over is. Met vaste lasten, spaardoelen en voorlezen. Op de pc én je Android-telefoon. | 0.1.2 |
 | [**DraveKookboek**](https://github.com/mbrv4ever/DraveKookboek) | Je eigen recepten met kookstand, voorlezen en kookwekkers. | 1.0.4 |
 | [**DraveLeon**](https://github.com/mbrv4ever/DraveLeon) | Leer de stem Leon woorden goed uitspreken: typ een zin, luister woord voor woord en verbeter wat fout klinkt. Je lijst geldt voor alle Drave-apps met Leon. | 0.1.1 |
-| [**DraveLink**](https://github.com/mbrv4ever/DraveLink) | Chat en bestanden delen op je eigen netwerk (LAN) - zonder internet, zonder cloud. Onderdeel van de Dravenlock-reeks. | 0.6.1 |
+| [**DraveLink**](https://github.com/mbrv4ever/DraveLink) | Chatten en bestanden delen op je eigen netwerk - zonder internet, zonder cloud. Supersnel en klein (Rust). Werkt ook als er een router achter je modem zit, en via Tailscale. | 1.1 |
 | [**DraveNote**](https://github.com/mbrv4ever/DraveNote) | Lokale markdown-notities. | 0.7.2 |
 | [**DraveOffice**](https://github.com/mbrv4ever/DraveOffice) | Lokale, offline office-suite: tekstverwerker, rekenblad, rekenmachine, kasboek, presentatie, tekenen en database. | 0.5.2 |
 | [**DravePack**](https://github.com/mbrv4ever/DravePack) | Bestanden in- en uitpakken. | 0.3.2 |
