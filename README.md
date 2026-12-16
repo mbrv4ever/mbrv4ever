@@ -65,7 +65,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 | [**DraveVerkenner**](https://github.com/mbrv4ever/DraveVerkenner) | Snelle verkenner met grote knoppen en een voorbeeldscherm: snel naar je mappen en schijven, eigen vaste plekken, razendsnel zoeken. Verwijderen gaat altijd naar de Prullenbak. | 1.0 |
 | [**DraveDownload**](https://github.com/mbrv4ever/DraveDownload) | Eerlijke downloadmanager: link of torrent plakken, pauze en verder, snelheidsknop, virustest na elke download en Leon die vertelt hoe het ging. | 0.2.1 |
 | [**DraveNotitie**](https://github.com/mbrv4ever/DraveNotitie) | Plakbriefje rechtsboven op je bureaublad met een lijstje om af te vinken; even uit beeld naar het systeemvak bij de klok. | 1.1 |
-| [**DraveWeer**](https://github.com/mbrv4ever/DraveWeer) | Het weerbericht en de verwachting voor jouw plaats, groot en duidelijk. Nu supersnel in Rust, met de temperatuur in het systeemvak. | 2.0 |
+| [**DraveWeer**](https://github.com/mbrv4ever/DraveWeer) | Het weerbericht en de verwachting voor jouw plaats, groot en duidelijk. Supersnel in Rust, met de temperatuur in het systeemvak. Nieuw: Leon leest het weer voor. | 2.1 |
 | [**DraveZoom**](https://github.com/mbrv4ever/DraveZoom) | Schermvergrootglas: vergroot het stuk scherm rond je muis, met filters (grijswaarden, kleuren omkeren, hoog contrast) voor wie slecht ziet. Lokaal, offline, gratis (met donatie). | 0.16.2 |
 
 ### 🎨 Media en creatief
