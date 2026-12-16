@@ -92,7 +92,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 | App | Wat doet het? | Versie |
 |---|---|---|
 | [**DraveMaatje**](https://github.com/mbrv4ever/DraveMaatje) | Je maatje voor de pc, voor ouderen en iedereen zonder pc-kennis: kijkt je pc na, helpt met instellingen in gewone taal, leest voor en beschermt je tegen oplichters. Verandert nooit iets zonder te vragen. Nieuw: *Is mijn pc nog van mij?* | 0.7 |
-| [**DeskButler**](https://github.com/mbrv4ever/DeskButler) | Je digitale butler voor e-mail, taken, notities, downloads en meer, in één venster. | 6.7.3 |
+| [**DeskButler**](https://github.com/mbrv4ever/DeskButler) | Je digitale butler voor e-mail, taken, notities, downloads en meer, in één venster. | 6.7.4 |
 | [**DraveBackup**](https://github.com/mbrv4ever/DraveBackup) | Geplande lokale back-up van je mappen. | 0.1.2 |
 | [**DraveExplorer**](https://github.com/mbrv4ever/DraveExplorer) | Een snelle, toegankelijke verkenner voor je bestanden. Lokaal, offline, donationware. | 0.7.3 |
 | [**DraveGuard**](https://github.com/mbrv4ever/DraveGuard) | Beveiliging, opschonen en onderhoud voor je pc en je Android-telefoon. Versie 2.0 is helemaal opnieuw gemaakt in Rust: snel en licht (7 MB). | 2.0 |
