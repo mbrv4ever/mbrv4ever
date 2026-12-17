@@ -42,7 +42,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 | [**Drave Visual Buddy**](https://github.com/mbrv4ever/VisualBuddy) | Je hulpje als je slecht ziet: leest hardop voor wat er op je scherm staat (F7-F10), eigen browser met grote knoppen en Leesmodus, leest je mail voor en controleert of die te vertrouwen is. | 0.9 |
 | [**DraveAgenda**](https://github.com/mbrv4ever/DraveAgenda) | Rustige agenda met grote letters, herinneringen en een stem die voorleest wat er vandaag staat. | 1.1.1 |
 | [**DraveBeurs**](https://github.com/mbrv4ever/DraveBeurs) | Volg aandelen en koersen op een overzichtelijk dashboard. | 1.0.1 |
-| [**DraveCodex**](https://github.com/mbrv4ever/DraveCodex) | Offline campagne-wiki. | 0.2.2 |
+| [**DraveCodex**](https://github.com/mbrv4ever/DraveCodex) | Offline campagne-wiki voor D&D: pagina's voor NPC's, locaties en sessies, aan elkaar gelinkt, met PDF van je hele codex. Nu in Rust: klein en snel. | 1.0 |
 | [**DraveContrast**](https://github.com/mbrv4ever/DraveContrast) | Kleurcontrast-checker volgens WCAG. Kies een tekstkleur en een achtergrond; de app rekent de contrastverhouding uit en zegt of het voldoende is (AA/AAA), met een live voorbeeld. Lokaal, offline, gratis (met donatie). | 0.2.2 |
 | [**DraveConvert**](https://github.com/mbrv4ever/DraveConvert) | Lokale media- en bestandsconverter (afbeeldingen, audio, video). Lokaal, offline, geen cloud, geen account. | 0.1.2 |
 | [**DraveEdit**](https://github.com/mbrv4ever/DraveEdit) | Website-bouwer zonder code: sleep blokjes naar je pagina, met live voorbeeld en export naar HTML, website-zip of een installeerbare PWA. Nu in Rust: klein (1 MB) en snel. | 1.0 |
