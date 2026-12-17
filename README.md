@@ -23,7 +23,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 
 ---
 
-## Alle 76 apps
+## Alle 77 apps
 
 ### 🤖 AI
 
@@ -72,6 +72,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 
 | App | Wat doet het? | Versie |
 |---|---|---|
+| [**DraveKaart**](https://github.com/mbrv4ever/DraveKaart) | Maak je eigen ansichtkaart voor elke gelegenheid, met hoekversieringen zoals ijsbloemen en een guirlande met lichtjes. Printen of digitaal versturen. | 1.0 |
 | [**DraveKaraoke**](https://github.com/mbrv4ever/DraveKaraoke) | Samen zingen met je pc en je mobiel: kies een YouTube-liedje op je mobiel, de songtekst loopt mee (ook duet). Met muziek-modus en eigen Android-app. Alles blijft thuis op je wifi. | 0.2 |
 | [**DraveSplitser**](https://github.com/mbrv4ever/DraveSplitser) | Haal een liedje uit elkaar: zonder zang (je eigen karaoke), de instrumenten los, of alleen een schone stem. Nu ook de songtekst met tijden en samples. Helemaal offline. | 1.1.0 |
 | [**DraveComic**](https://github.com/mbrv4ever/DraveComic) | Maak je eigen stripboek: vakjes, plaatjes, zelf tekenen in lagen, ballonnen en geluidswoorden, achtergronden laag op laag, kaft en bladeren. Als PDF of plaatjes. | 0.6.0 |
