@@ -23,7 +23,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 
 ---
 
-## Alle 77 apps
+## Alle 78 apps
 
 ### 🤖 AI
 
@@ -38,6 +38,7 @@ In elke zip zit een **snelgids** (PDF) met uitleg in grote letters.
 
 | App | Wat doet het? | Versie |
 |---|---|---|
+| [**DraveKerkklok**](https://github.com/mbrv4ever/DraveKerkklok) | Een torenklok voor je computer die slaat zoals de kerk: kwartier, halfuur en het hele uur. Alleen overdag. | 1.0 |
 | [**Drave Visual Buddy**](https://github.com/mbrv4ever/VisualBuddy) | Je hulpje als je slecht ziet: leest hardop voor wat er op je scherm staat (F7-F10), eigen browser met grote knoppen en Leesmodus, leest je mail voor en controleert of die te vertrouwen is. | 0.9 |
 | [**DraveAgenda**](https://github.com/mbrv4ever/DraveAgenda) | Rustige agenda met grote letters, herinneringen en een stem die voorleest wat er vandaag staat. | 1.1.1 |
 | [**DraveBeurs**](https://github.com/mbrv4ever/DraveBeurs) | Volg aandelen en koersen op een overzichtelijk dashboard. | 1.0.1 |
